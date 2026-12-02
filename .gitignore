@@ -1,0 +1,29 @@
+# Données brutes et produites (versionnées par DVC, jamais par Git)
+*.zip
+*.mat
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+*.parquet
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# MLflow / artefacts locaux
+mlruns/
+mlartifacts/
+artifacts/*.joblib
+artifacts/*.pt
+
+# Secrets et IDE
+.env
+.vscode/
+.idea/
